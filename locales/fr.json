@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "experience": "Expérience",
+    "host": "L'hôtesse",
+    "table": "La table",
+    "traditions": "Traditions",
+    "eco": "Éco",
+    "shop": "Boutique",
+    "gallery": "Galerie",
+    "book": "Réserver"
+  },
+  "loading": {
+    "tagline": "La vie lente, près d'Agadir"
+  },
+  "hero": {
+    "eyebrow": "Éco-tourisme · Souss, Maroc",
+    "title_line1": "Des journées lentes",
+    "title_line2": "sous les oliviers",
+    "subtitle": "Une expérience marocaine 100 % en plein air, près d'Agadir — thé à la menthe, cuisine de la ferme et longues heures à l'ombre des feuillages.",
+    "cta_discover": "Découvrir l'expérience",
+    "cta_book": "Réserver votre visite",
+    "scroll": "Faites défiler pour rêver"
+  },
+  "about": {
+    "eyebrow": "Bienvenue à Green Akal",
+    "title": "Un jardin, un feu, et la chaleur d'être reçu.",
+    "p1": "Green Akal est une éco-ferme familiale nichée dans les collines vertes au-dessus d'Agadir. Nous y ouvrons nos arbres, notre table et notre rythme quotidien aux voyageurs en quête de vrai.",
+    "p2": "Pas de murs, pas de hâte, pas de scénario — seulement le vent dans les ficus, la bouilloire sur la braise, et l'art lent de l'hospitalité marocaine, tel qu'il s'est toujours vécu.",
+    "stat1_value": "100 %",
+    "stat1_label": "En plein air",
+    "stat2_value": "Depuis 2019",
+    "stat2_label": "Famille & ferme",
+    "stat3_value": "20 min",
+    "stat3_label": "D'Agadir",
+    "quote": "« Akal » signifie la terre, en amazigh. Nous vous la rendons, doucement."
+  },
+  "host": {
+    "eyebrow": "Rencontrez votre hôtesse",
+    "name": "Reçus par Khadija",
+    "title": "Un accueil qui ressemble à la maison, pas à un hôtel.",
+    "p1": "Khadija reçoit chaque invité avec un thé à la menthe, du pain frais et un sourire qui n'a pas besoin de traduction. Formée par sa mère et sa grand-mère, elle verse dans chaque visite les rituels de la vallée du Souss.",
+    "p2": "Elle parle tachelhit, darija, français et un peu d'anglais — mais surtout, elle parle la langue universelle des mains chaudes et d'une table généreuse.",
+    "signature": "— Khadija, votre hôtesse"
+  },
+  "outdoor": {
+    "eyebrow": "L'expérience extérieure",
+    "title": "Des tapis sous les arbres. Le ciel pour plafond.",
+    "p1": "Nous n'avons pas de chambres — nous avons de l'ombre. Sous les ficus centenaires, des kilims tissés à la main et de basses tables en bois deviennent votre salon pour la journée.",
+    "p2": "Allongez-vous. Lisez. Faites la sieste. Écoutez les oiseaux et le carillon des feuilles. C'est le Maroc lent et généreux que vous étiez venu chercher.",
+    "feat1": "Jardin sauvage",
+    "feat2": "Kilims et coussins berbères",
+    "feat3": "Hamacs & majlis ombragés",
+    "feat4": "Oiseaux, brise, soleil"
+  },
+  "culinary": {
+    "eyebrow": "La table",
+    "title": "De la ferme au feu, comme cuisinaient les grand-mères.",
+    "p1": "Nos tagines mijotent sur la braise, notre pain cuit au four en terre, nos salades sont cueillies une heure plus tôt. Rien ne voyage loin ici, et rien n'est pressé.",
+    "p2": "Végétarien ou avec viande, votre repas arrive sur une vaisselle en terre cuite — exactement comme on le sert dans ces vallées depuis des siècles.",
+    "menu_title": "Ce qui arrive sur votre table",
+    "dish1": "Tagine lent sur la braise",
+    "dish2": "Pain de campagne cuit au four en terre",
+    "dish3": "Salade du jour du jardin",
+    "dish4": "Miel de montagne & huile d'olive",
+    "dish5": "Thé à la menthe, par trois",
+    "dish6": "Confiture de citron maison"
+  },
+  "activities": {
+    "eyebrow": "Activités & traditions",
+    "title": "Participez. Ne regardez pas seulement.",
+    "p1": "Green Akal est un lieu où l'on fait, de ses mains. Pétrir le pain, allumer le feu, verser le thé de haut — chaque geste est une invitation, jamais un spectacle.",
+    "act1_title": "Cuisiner un tagine berbère",
+    "act1_desc": "Choisir les légumes, assaisonner le tagine en terre cuite, entretenir la braise avec Khadija.",
+    "act2_title": "Le rituel du thé",
+    "act2_desc": "Apprenez les trois services — amer comme la vie, doux comme l'amour, léger comme la mort.",
+    "act3_title": "Marche dans le verger",
+    "act3_desc": "Citronniers, oliviers, figuiers et grenadiers — une promenade au fil des saisons du Souss.",
+    "act4_title": "Soirées au feu",
+    "act4_desc": "Pain, histoires et ciel du désert qui s'allume au-dessus des ficus."
+  },
+  "eco": {
+    "eyebrow": "Éco & durabilité",
+    "title": "Nous n'avons pas construit un lodge. Nous l'avons fait pousser.",
+    "p1": "Tout ce que vous touchez à Green Akal a été choisi pour laisser la terre meilleure que nous l'avons trouvée. Du compost depuis la cuisine, l'eau du puits, l'énergie du soleil.",
+    "p2": "Même nos rouleaux en papier deviennent des pots à semis. Ici, la durabilité n'est pas une brochure — c'est la seule façon dont la ferme a jamais eu du sens.",
+    "pillar1_title": "Cuisine zéro déchet",
+    "pillar1_desc": "Restes compostés, conserves en bocaux, zéro plastique à usage unique.",
+    "pillar2_title": "Upcycling à la ferme",
+    "pillar2_desc": "Rouleaux en papier, bocaux en verre, vieux bois — tout a une seconde vie.",
+    "pillar3_title": "Sol vivant",
+    "pillar3_desc": "Nous nourrissons la terre avant qu'elle nous nourrisse — lentement, à la main."
+  },
+  "products": {
+    "eyebrow": "Fait maison à la ferme",
+    "title": "De nos arbres à votre table.",
+    "p1": "Une petite gamme honnête de confitures et de trésors d'arrière-cuisine, préparée dans le silence du verger. Chaque pot repart avec l'invité qui le choisit.",
+    "product1_title": "Confiture de citron maison",
+    "product1_desc": "Tournée à la main avec du sucre et de la patience — claire, dorée, inoubliable.",
+    "product2_title": "Citrons mûris au soleil",
+    "product2_desc": "Directement de l'arbre, cueillis le matin de votre visite.",
+    "product3_title": "Le garde-manger",
+    "product3_desc": "Huile d'olive, miel de montagne, herbes séchées — dans des paniers, jamais dans des boîtes.",
+    "cta": "Demandez à Khadija un pot à emporter"
+  },
+  "gallery": {
+    "eyebrow": "Galerie cinématique",
+    "title": "Petits fragments d'une journée lente.",
+    "subtitle": "Cliquez sur lecture. Restez un peu."
+  },
+  "testimonials": {
+    "eyebrow": "Ce que disent nos invités",
+    "title": "Lettres de la table.",
+    "t1_quote": "Nous étions venus pour déjeuner. Nous sommes restés jusqu'aux étoiles. Le tagine de Khadija est le meilleur repas de notre voyage au Maroc.",
+    "t1_name": "Camille & Julien",
+    "t1_origin": "Paris, France",
+    "t2_quote": "Ce n'est pas une activité touristique, c'est une invitation dans une famille. Le jardin, le thé, le silence — pure magie.",
+    "t2_name": "Sarah K.",
+    "t2_origin": "Londres, UK",
+    "t3_quote": "Authentique, généreux, beau. Nous avons acheté trois pots de confiture de citron, on aurait voulu en glisser un quatrième dans la valise.",
+    "t3_name": "Elena Rossi",
+    "t3_origin": "Milan, Italie",
+    "t4_quote": "L'après-midi le plus paisible de notre voyage. Nous ne savions pas à quel point il fallait ralentir, jusqu'à ce que Green Akal nous ralentisse.",
+    "t4_name": "Mark & Anna",
+    "t4_origin": "Amsterdam, NL"
+  },
+  "booking": {
+    "eyebrow": "Réservez votre table sous les arbres",
+    "title_line1": "Venez pour la journée.",
+    "title_line2": "Repartez avec l'année.",
+    "subtitle": "Déjeuners, cérémonies du thé, soirées au feu, réservations privées de groupe — écrivez à Khadija directement sur WhatsApp et elle dessinera la journée avec vous.",
+    "cta_whatsapp": "Réserver sur WhatsApp",
+    "cta_email": "Nous écrire un message",
+    "note": "Sur réservation · Déjeuner, thé & soirées · Option végétarienne"
+  },
+  "footer": {
+    "tagline": "Une expérience marocaine lente et écologique, sous les oliviers de la vallée du Souss.",
+    "explore_title": "Explorer",
+    "contact_title": "Nous contacter",
+    "address": "Douar Green Akal · Près d'Agadir, Souss-Massa, Maroc",
+    "hours": "Ouvert du mardi au dimanche · Sur réservation",
+    "rights": "© {year} Green Akal · Éco-tourisme au Maroc",
+    "credits": "Fait à la main avec soin",
+    "language_label": "Langue"
+  },
+  "marquee": {
+    "items": [
+      "Vie lente",
+      "De la ferme à la table",
+      "Plein air",
+      "Hospitalité marocaine",
+      "Éco-tourisme",
+      "Vallée du Souss",
+      "Fait main",
+      "Tagine sur braise"
+    ]
+  }
+}

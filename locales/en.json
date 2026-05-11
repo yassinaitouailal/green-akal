@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "experience": "Experience",
+    "host": "Host",
+    "table": "Table",
+    "traditions": "Traditions",
+    "eco": "Eco",
+    "shop": "Shop",
+    "gallery": "Gallery",
+    "book": "Book"
+  },
+  "loading": {
+    "tagline": "A slow life unfolding near Agadir"
+  },
+  "hero": {
+    "eyebrow": "Eco-tourism · Souss, Morocco",
+    "title_line1": "Slow days under",
+    "title_line2": "the olive trees",
+    "subtitle": "A 100% outdoor Moroccan experience near Agadir — handcrafted tea, farm-grown meals, and quiet hours beneath the leaves.",
+    "cta_discover": "Discover the Experience",
+    "cta_book": "Book Your Visit",
+    "scroll": "Scroll to wander"
+  },
+  "about": {
+    "eyebrow": "Welcome to Green Akal",
+    "title": "A garden, a fire, and the warmth of being received.",
+    "p1": "Green Akal is a family-run eco-farm tucked into the soft green hills outside Agadir. We open our trees, our table and our daily rhythm to travellers searching for something honest.",
+    "p2": "No buildings, no rush, no script — just the wind in the ficus, a kettle on the embers, and the slow art of Moroccan hospitality, the way it was always meant to be lived.",
+    "stat1_value": "100%",
+    "stat1_label": "Outdoor experience",
+    "stat2_value": "Since 2019",
+    "stat2_label": "Family-grown",
+    "stat3_value": "20 min",
+    "stat3_label": "From Agadir",
+    "quote": "“Akal” means earth, in Amazigh. We give it back to you, gently."
+  },
+  "host": {
+    "eyebrow": "Meet your host",
+    "name": "Hosted by Khadija",
+    "title": "A welcome that feels like home, not a hotel.",
+    "p1": "Khadija greets every guest with mint tea, fresh bread and a smile that needs no translation. Trained by her mother and her grandmother, she pours the rituals of the Souss valley into every visit.",
+    "p2": "She speaks Tachelhit, Darija, French and a little English — but mostly, she speaks the universal language of warm hands and a generous table.",
+    "signature": "— Khadija, your host"
+  },
+  "outdoor": {
+    "eyebrow": "The outdoor experience",
+    "title": "Rugs under the trees. Sky for a ceiling.",
+    "p1": "We don't have rooms — we have shade. Beneath ancient ficus canopies, hand-woven kilims and low wooden tables become your living room for the day.",
+    "p2": "Lie down. Read. Nap. Listen to the birds and the wind chimes of the leaves. This is the slow, generous Morocco you came looking for.",
+    "feat1": "Wild garden setting",
+    "feat2": "Berber kilims & cushions",
+    "feat3": "Hammocks & shaded majlis",
+    "feat4": "Birds, breeze, sunlight"
+  },
+  "culinary": {
+    "eyebrow": "The table",
+    "title": "Farm-to-fire, the way grandmothers cook.",
+    "p1": "Our tagines are slow-cooked on wood embers, our bread baked in a clay oven, our salads picked an hour ago. Nothing here travels far, and nothing is hurried.",
+    "p2": "Vegetarian or with meat, your meal arrives on hand-thrown earthenware — exactly as it has been served in these valleys for centuries.",
+    "menu_title": "What lands on your table",
+    "dish1": "Slow tagine on embers",
+    "dish2": "Hand-baked country bread",
+    "dish3": "Garden salad of the day",
+    "dish4": "Mountain honey & olive oil",
+    "dish5": "Fresh mint tea, three times",
+    "dish6": "Homemade lemon jam"
+  },
+  "activities": {
+    "eyebrow": "Activities & traditions",
+    "title": "Take part. Don't just watch.",
+    "p1": "Green Akal is a place to do, with your hands. Roll bread, light the fire, pour the tea from a height — every gesture is an invitation, never a performance.",
+    "act1_title": "Cook a Berber tagine",
+    "act1_desc": "Hand-pick the vegetables, season the clay pot, and tend the embers with Khadija.",
+    "act2_title": "The Moroccan tea ritual",
+    "act2_desc": "Learn the three pours — bitter as life, sweet as love, gentle as death.",
+    "act3_title": "Walk the orchard",
+    "act3_desc": "Lemon, olive, fig and pomegranate trees — a tour through the seasons of the Souss.",
+    "act4_title": "Fireside evenings",
+    "act4_desc": "Bread, stories, and the desert sky lighting up above the ficus."
+  },
+  "eco": {
+    "eyebrow": "Eco & sustainability",
+    "title": "We didn't build a lodge. We grew one.",
+    "p1": "Everything you touch at Green Akal has been chosen to leave the soil better than we found it. Compost from the kitchen, water from the well, energy from the sun.",
+    "p2": "Even our paper rolls become seedling pots. Sustainability isn't a brochure here — it's the only way the farm has ever made sense.",
+    "pillar1_title": "Zero-waste kitchen",
+    "pillar1_desc": "Composted scraps, jarred preserves, no single-use plastic.",
+    "pillar2_title": "Upcycling on the farm",
+    "pillar2_desc": "Paper rolls, glass jars and old wood — everything has a second life.",
+    "pillar3_title": "Living soil",
+    "pillar3_desc": "We feed the earth before it feeds us — slowly, patiently, by hand."
+  },
+  "products": {
+    "eyebrow": "Homemade from the farm",
+    "title": "From our trees to your table.",
+    "p1": "A small, honest range of preserves and pantry treasures, made in the quiet of the orchard. Each jar leaves with the guest who picks it.",
+    "product1_title": "Homemade lemon jam",
+    "product1_desc": "Hand-stirred with sugar and patience — bright, golden and unforgettable.",
+    "product2_title": "Sun-ripened lemons",
+    "product2_desc": "Straight from the tree, picked the morning of your visit.",
+    "product3_title": "Pantry collection",
+    "product3_desc": "Olive oil, mountain honey, dried herbs — gathered in baskets, never in boxes.",
+    "cta": "Ask Khadija for a jar to take home"
+  },
+  "gallery": {
+    "eyebrow": "Cinematic gallery",
+    "title": "Small fragments of a slow day.",
+    "subtitle": "Press play. Stay a while."
+  },
+  "testimonials": {
+    "eyebrow": "What our guests say",
+    "title": "Letters from the table.",
+    "t1_quote": "We came for lunch. We stayed until the stars came out. Khadija's tagine is the best meal we had in Morocco.",
+    "t1_name": "Camille & Julien",
+    "t1_origin": "Paris, France",
+    "t2_quote": "It feels less like a tourist activity and more like being invited into a family. The garden, the tea, the silence — pure magic.",
+    "t2_name": "Sarah K.",
+    "t2_origin": "London, UK",
+    "t3_quote": "Authentic, generous, beautiful. We bought three jars of lemon jam and wished we could fit a fourth in our luggage.",
+    "t3_name": "Elena Rossi",
+    "t3_origin": "Milan, Italy",
+    "t4_quote": "The most peaceful afternoon of our trip. We didn't realize how much we needed to slow down until Green Akal slowed us down.",
+    "t4_name": "Mark & Anna",
+    "t4_origin": "Amsterdam, NL"
+  },
+  "booking": {
+    "eyebrow": "Reserve your table under the trees",
+    "title_line1": "Come for the day.",
+    "title_line2": "Leave with the year.",
+    "subtitle": "Lunches, tea ceremonies, fireside evenings and private group bookings — message Khadija directly on WhatsApp and she will design the day with you.",
+    "cta_whatsapp": "Book on WhatsApp",
+    "cta_email": "Write us a message",
+    "note": "Reservation required · Lunch, tea & evening sittings · Vegetarian friendly"
+  },
+  "footer": {
+    "tagline": "A slow Moroccan eco-experience, hosted under the olive trees of the Souss valley.",
+    "explore_title": "Explore",
+    "contact_title": "Get in touch",
+    "address": "Douar Green Akal · Outside Agadir, Souss-Massa, Morocco",
+    "hours": "Open Tuesday – Sunday · By reservation",
+    "rights": "© {year} Green Akal · Eco-tourism in Morocco",
+    "credits": "Handcrafted with care",
+    "language_label": "Language"
+  },
+  "marquee": {
+    "items": [
+      "Slow living",
+      "Farm to table",
+      "Outdoor experience",
+      "Moroccan hospitality",
+      "Eco tourism",
+      "Souss valley",
+      "Handmade",
+      "Wood-fire tagine"
+    ]
+  }
+}

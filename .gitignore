@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.DS_Store
+.env*.local
+*.log
+next-env.d.ts
+.vscode
+.vercel
+
+# Duplicate raw media folder — the canonical copy lives in public/image/
+/image/
